@@ -31,3 +31,7 @@ Client-only 3D starter using Vite, TypeScript, and React Three Fiber.
 - `src/shared` - shared app constants and utilities
 - `public/assets` - static scene metadata/configuration
 - `public/textures` - static texture files
+
+## Repository
+
+- GitHub: [https://github.com/Naim-Bijapure/3d-chess](https://github.com/Naim-Bijapure/3d-chess)

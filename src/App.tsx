@@ -154,6 +154,14 @@ function App() {
       <header className="app-header">
         <h1>3D P2P Chess</h1>
         <p>React Three Fiber + chess.js + PeerJS</p>
+        <a
+          className="repo-link"
+          href="https://github.com/Naim-Bijapure/3d-chess"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View Source on GitHub
+        </a>
       </header>
 
       <section className="control-panel">
