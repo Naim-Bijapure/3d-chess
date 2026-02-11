@@ -1,0 +1,99 @@
+.app-shell {
+  display: grid;
+  gap: 1rem;
+  width: min(1200px, 96vw);
+  margin: 0 auto;
+  padding: 1.2rem;
+}
+
+.app-header {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.app-header p {
+  margin: 0;
+  color: #a7b0c0;
+}
+
+.control-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.control-card {
+  background: #111827;
+  border: 1px solid #293548;
+  border-radius: 12px;
+  padding: 0.85rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.control-card h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.control-card p {
+  margin: 0;
+  color: #d2d8e1;
+}
+
+.control-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+button,
+input {
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 0.4rem 0.6rem;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #38bdf8;
+}
+
+.active-btn {
+  border-color: #22c55e;
+}
+
+.status-bar {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  color: #d0d9e4;
+}
+
+.status-message {
+  color: #94a3b8;
+}
+
+.scene-container {
+  height: min(72vh, 760px);
+  border: 1px solid #223047;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .control-panel {
+    grid-template-columns: 1fr;
+  }
+}
